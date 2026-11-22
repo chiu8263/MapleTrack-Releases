@@ -1,4 +1,9 @@
 {
   "version": "2.5.1",
-  "downloadUrl": "https://github.com/chiu8263/MapleTrack-Releases"
+  "downloadUrl": "https://github.com/chiu8263/MapleTrack-Releases",
+  "releaseNotes": [
+    "改善楓幣辨識，支援誤讀為小數點的千分位分隔符。",
+    "各技能群組獨立保存簡易計時器的大小、位置與工具列圖釘狀態。",
+    "新增辨識問題回報，可獨立記錄 10 分鐘並匯出 ZIP 供作者分析。"
+  ]
 }
